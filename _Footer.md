@@ -1,0 +1,1 @@
+For support or inquiries, contact us at [ozkeisar@gmail.com](mailto:ozkeisar@gmail.com)
