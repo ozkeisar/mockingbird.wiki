@@ -10,4 +10,3 @@
     
     -   Once the command has been executed successfully, try running Mockingbird again.
 
-For support or inquiries, contact us at ozkeisar@gmail.com
