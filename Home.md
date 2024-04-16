@@ -1,5 +1,8 @@
 
 
+<p align="center">
+<img src="https://github.com/ozkeisar/mockingbird/assets/34401842/51320104-1f8d-4734-b964-661a8882c27e" width="200" align='center' >
+<p>
 # Mockingbird: Elevate Your Development Workflow
 
 Welcome to Mockingbird - the ultimate solution to turbocharge your development process! Say goodbye to endless waiting for server development or integration bottlenecks. With Mockingbird, you're in control, driving your projects forward at lightning speed.
