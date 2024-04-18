@@ -4,7 +4,7 @@
 
  -  **Open terminal and Run Command:**
    
-        `xattr -c /Applications/Mockingbird.app` 
+        xattr -c /Applications/Mockingbird.app 
         
  -  **Verify Mockingbird:**
     
