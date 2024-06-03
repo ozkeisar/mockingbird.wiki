@@ -1,4 +1,3 @@
-# FQ&A
 ## How does Mockingbird compare to other mock server tools like WireMock
 
 Mockingbird offers several advantages over other mock server tools like WireMock:
