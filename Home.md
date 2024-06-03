@@ -148,7 +148,5 @@ Don't let server development slow you down. Experience the power of Mockingbird 
 
 Go to [Releases](https://github.com/ozkeisar/mockingbird/releases) and download the app.
 
-For support or inquiries, contact us at ozkeisar@gmail.com
-
 Happy coding with Mockingbird! 🚀
 
