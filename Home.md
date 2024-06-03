@@ -148,18 +148,6 @@ Don't let server development slow you down. Experience the power of Mockingbird 
 
 Go to [Releases](https://github.com/ozkeisar/mockingbird/releases) and download the app.
 
-
-## Troubleshooting
-### Error - Developer Cannot be Verified (Mac Users)
-
- -  **Open terminal and Run Command:**
-   
-        `xattr -c /Applications/Mockingbird.app` 
-        
- -  **Verify Mockingbird:**
-    
-    -   Once the command has been executed successfully, try running Mockingbird again.
-
 For support or inquiries, contact us at ozkeisar@gmail.com
 
 Happy coding with Mockingbird! 🚀
