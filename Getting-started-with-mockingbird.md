@@ -51,7 +51,4 @@ With your server, routes, and responses configured, you're ready to start the se
 - Test the endpoints from your frontend application or API client.
 - Iterate over your responses as needed to simulate various scenarios.
 
-## Conclusion
-Mockingbird provides a seamless experience for front-end developers needing to mock backend services. By following these steps, you can rapidly prototype and test various server responses, speeding up your development cycle and improving the quality of your applications.
-
 Happy mocking!
